@@ -103,9 +103,11 @@
 
 > 文 / [Oliver Wu](https://github.com/OliverWu515)，2025-01
 
+<!-- TOML-ITEM: id="item-关于考试-2" -->
+
 ---
 
-<!-- TOML-ITEM: id="item-关于考试-2" -->
+<!-- TOML-ITEM: id="item-关于考试-3" -->
 
 我在 2026 年秋季选了该课程，并非本科先修。考试题型为：填空题、判断题和大题。闭卷考试（要记不少公式），允许携带计算器。
 
